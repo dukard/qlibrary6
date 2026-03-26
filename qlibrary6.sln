@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30804.86
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "qlibrary6", "qlibrary6\qlibrary6.csproj", "{4DF69A58-20A6-42CE-8E52-3C0B84F79ED6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4DF69A58-20A6-42CE-8E52-3C0B84F79ED6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4DF69A58-20A6-42CE-8E52-3C0B84F79ED6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4DF69A58-20A6-42CE-8E52-3C0B84F79ED6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4DF69A58-20A6-42CE-8E52-3C0B84F79ED6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {32B5C1DB-172A-4798-9E2E-A644A24688FD}
+	EndGlobalSection
+EndGlobal
